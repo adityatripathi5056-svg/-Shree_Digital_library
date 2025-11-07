@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Shree Digital Library"
+            android:textSize="24sp"
+            android:textColor="#FFFFFF"
+            android:gravity="center" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Made by Aditya & Anshik"
+            android:textColor="#AAAAAA"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"/>
+        <Button android:id="@+id/btnAbout" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="About Library" android:layout_marginBottom="8dp"/>
+        <Button android:id="@+id/btnTimings" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Batch Timings" android:layout_marginBottom="8dp"/>
+        <Button android:id="@+id/btnFees" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Fees Info" android:layout_marginBottom="8dp"/>
+        <Button android:id="@+id/btnContact" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Contact Us" android:layout_marginBottom="8dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:layout_marginTop="20dp"/>
+    </LinearLayout>
+</ScrollView>

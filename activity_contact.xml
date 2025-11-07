@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp" android:background="#000000">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Contact Us" android:textSize="20sp" android:textColor="#FFFFFF"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Address: Shree Digital Library, Your Area" android:textColor="#CCCCCC" android:layout_marginTop="8dp"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Phone: +91-XXXXXXXXXX" android:textColor="#CCCCCC" android:layout_marginTop="4dp"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Email: shreedigital@example.com" android:textColor="#CCCCCC" android:layout_marginTop="4dp"/>
+</LinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="#000000">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="About Shree Digital Library" android:textSize="20sp" android:textColor="#FFFFFF"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="We provide wifi access; bring your own devices. Quiet study environment. Digital resources available." android:textColor="#CCCCCC" android:layout_marginTop="8dp"/>
+    </LinearLayout>
+</ScrollView>
